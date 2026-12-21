@@ -27,8 +27,8 @@
 
 
 
-<h2 data-importer="text" align="left">Connecting players with</h2>
+<h2 data-importer="text" align="left">working in </h2>
 
-<a href="https://github.com/AdvanceCity">
-  <img src="./advance-roleplay.png" width="350" alt="Advance Roleplay" />
+<a href="https://github.com/strapper-team">
+  <img src="./strapper.png" width="350" alt="Advance Roleplay" />
 </a>
